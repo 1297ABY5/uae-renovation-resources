@@ -8,6 +8,10 @@
 
 ## Dubai villa research files
 
+[Explore the Dubai Villa Research library](https://1297aby5.github.io/uae-renovation-resources/) to search bilingual villa studies, compare cost assumptions and check how much floor-area evidence is available by community. Each study links to its own guide.
+
+[Download the seven tables and methods](https://1297aby5.github.io/uae-renovation-resources/data.zip) · [Watch the short visual summary](https://1297aby5.github.io/uae-renovation-resources/brief.mp4) · [Follow the RSS feed](https://1297aby5.github.io/uae-renovation-resources/feed.xml)
+
 [Open the machine-readable catalogue](research/dubai-villa-reference.json) or [follow changes to the catalogue](https://github.com/1297ABY5/uae-renovation-resources/commits/main/research/dubai-villa-reference.json.atom).
 
 The catalogue brings together three kinds of evidence. The renovation cost index gives modelled allowances, the historical building register analysis measures the completeness of floor-area data, and the finish register records decisions about material samples. Their scopes and dates differ. Check the original notes before combining figures.
