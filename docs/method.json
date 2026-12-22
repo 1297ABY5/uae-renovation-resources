@@ -1,0 +1,51 @@
+{
+  "publication": "https://1297aby5.github.io/uae-renovation-resources/",
+  "edition": "2026-12-23",
+  "cost_model": "2026-12-22",
+  "attribution": [
+    "First Unicorn Interiors cost assumptions at https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+    "Dubai Land Department via Bayanat Portal, 2017 snapshot adapted by Unicorn Renovations",
+    "Federal Competitiveness and Statistics Centre via Bayanat Portal, Dubai producer prices. Quarterly indices by industry, change = 100 × (value / year-earlier value − 1). https://bayanat.ae/en/Datasets/Dataset-info?id=9zYykNAUm9ywHnZPMYfJHPeZkuKZWGpQneLQaf2mgRg",
+    "These three inputs use https://creativecommons.org/licenses/by/4.0/",
+    "The original design guides and finishes belong to their respective publishers."
+  ],
+  "source_pages": {
+    "First Unicorn Interiors": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+    "Unicorn Renovations": "https://www.unicornrenovations.com/guides/#villa-register",
+    "Dubai Lux Renovate": "https://dubailuxrenovate.com/press/#finish-register",
+    "Al Barari": "https://albararivillarenovations.com/neighbourhoods#villa-comparison",
+    "Al Barsha": "https://albarshavillarenovations.com/neighbourhoods#villa-comparison",
+    "Arabian Ranches": "https://arabianranchesvillarenovations.com/neighbourhoods#villa-comparison",
+    "DAMAC Hills": "https://damachillsvillarenovations.com/neighbourhoods#villa-comparison",
+    "Dubai Hills": "https://dubaihillsvillarenovations.com/neighbourhoods#villa-comparison",
+    "Emirates Hills": "https://emirateshillsvillarenovations.com/neighbourhoods#villa-comparison",
+    "Jumeirah Bay Island": "https://jumeirahbayislandvillarenovations.com/neighbourhoods#villa-comparison",
+    "Jumeirah Golf Estates": "https://jumeirahgolfestatesvillarenovations.com/neighbourhoods#villa-comparison",
+    "Jumeirah Islands": "https://jumeirahislandsvillarenovations.com/neighbourhoods#villa-comparison",
+    "Jumeirah Park": "https://jumeirahparkvillarenovations.com/neighbourhoods#villa-comparison",
+    "Jumeirah": "https://jumeirahvillarenovations.com/neighbourhoods#villa-comparison",
+    "The Lakes": "https://lakesvillarenovations.com/neighbourhoods#villa-comparison",
+    "La Mer": "https://lamervillarenovations.com/neighbourhoods#villa-comparison",
+    "The Meadows": "https://meadowsvillarenovations.com/neighbourhoods#villa-comparison",
+    "Palm Jumeirah": "https://palmjumeirahvillarenovations.com/neighbourhoods#villa-comparison",
+    "Pearl Jumeirah": "https://pearljumeirahvillarenovations.com/neighbourhoods#villa-comparison",
+    "The Springs": "https://springsvillarenovations.com/neighbourhoods#villa-comparison",
+    "The Villa": "https://thevilladubairenovations.com/neighbourhoods#villa-comparison",
+    "Tilal Al Ghaf": "https://tilalalghafvillarenovations.com/neighbourhoods#villa-comparison",
+    "Victory Heights": "https://victoryheightsvillarenovations.com/neighbourhoods#villa-comparison"
+  },
+  "method": {
+    "scenarios": "Multiply the selected scope by the modelled mid-range endpoints and by (1 + contingency percentage / 100). Cost recovery only. No resale forecast, rebuild prices, financing, fees or other holding costs.",
+    "communities": "Direct matches including Dubai Hills Estate for Dubai Hills. Blank cells mean no match. Age and plot bands are planning estimates as of the model edition.",
+    "register": "2017 registered villas only, deduplicated within each community, 20 < built_up_area < 100000. Most frequent numeric bedroom category in that historical sample. See the linked register for geographic filters.",
+    "atlas": "Match each expression against the English question and site test, case insensitive. Themes overlap. Weekly pairs share at least one tag and prioritize least represented areas. A translation is not a further study.",
+    "tags": {
+      "Privacy and acoustics": "\\b(priv\\w*|acoustic\\w*|noise|quiet\\w*|sightline\\w*|screen\\w*|sounds?|calls?)\\b",
+      "Outdoor space": "\\b(pool\\w*|garden\\w*|shade\\w*|terrace\\w*|outdoor\\w*|lawn\\w*|balcon\\w*|courtyard\\w*|patio\\w*)\\b",
+      "Routes and access": "\\b(path\\w*|walk\\w*|route\\w*|circulation|access|entry|entrance\\w*|stair\\w*|corridor\\w*|landing\\w*|hall\\w*|pass\\w*)\\b",
+      "Cooking and dining": "\\b(breakfast|dining|grocer\\w*|cook\\w*|kitchen\\w*|meal\\w*|pantry|table\\w*)\\b",
+      "Flexible rooms": "\\b(guests?|office\\w*|stud(y|ies)|studio\\w*|bedroom\\w*|playroom\\w*|work\\w*)\\b",
+      "Storage and services": "\\b(storage|wardrobe\\w*|laundry|cupboard\\w*|utility|service\\w*|cabinet\\w*|shel\\w*|storeroom\\w*)\\b"
+    }
+  }
+}

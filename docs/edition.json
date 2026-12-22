@@ -1,0 +1,24 @@
+{
+  "edition": "2026-12-23",
+  "fingerprint": "f7c7c8d33f297d3e5f72924e4db45db1401e6c7b667b4ff8f17254a4bc501c4c",
+  "sites": 23,
+  "models": 80,
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "atlas.csv": "2723b41c66fb7aea15360b51f830c80b64b42cffd681027f9f9087cd7968e45d",
+    "brief.mp4": "c8a63703584e43a9f788857650269331bb5de0e24aac88adc18d976a2017e9e1",
+    "communities.csv": "6ecd9676c659dfb0fed6a108d5a50bad3b5fac6cdcdd51ad65b30198b2db0c9a",
+    "costs.csv": "8de1d46252e4e47098f8b099a2ed1e0e5c6b1a23ca6c0f69867cea513010b272",
+    "data.zip": "a8cebfcdaaac399c820faed08451c90fbe9e3099528f7484fb759b4371ef8bc0",
+    "feed.xml": "477a80cf66cd26fc4efc61ffd281a93da2e5937ade7ab70ec021495dd0e4d437",
+    "filter.js": "1047da4272328d70a0abf6e37beb156e0c2dd9066dfce8fe897f0529f40cb689",
+    "finishes.csv": "e8e9b1acef7087c0cb3bb52d750a90fac50844795dd8afafc978a561056f4dba",
+    "index.html": "798ad7bc59e0c0f3eba2309570d3b243f4992c858e6e333148de1b29c006d4ea",
+    "materials.csv": "9a45833921878069efb69b748f4ad59a4fe21d0ae825cb06f5063dc3714c5c1f",
+    "method.json": "40cd8288849d4fd396bc671a4f8b2310b49b88aef570fabbdbe0052ae44d7e50",
+    "poster.jpg": "bde76afd3cb42dfdce3e122eee130f3186b3424d1fa046cecaefac7bdce396d9",
+    "register.csv": "e04e949ed83c28eceeb78710c8399b1a8828effe429f8e431f2407f266989af4",
+    "scenarios.csv": "face31f31176e256048578a7388adf4feab70c568d69b7ae35d1dae69971f3b6",
+    "style.css": "fcff6c4de7cbb65c0a708d85052eac58165ac71f68d970de415d605fd44169ca"
+  }
+}
