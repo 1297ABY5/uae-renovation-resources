@@ -1,0 +1,193 @@
+{
+  "format_version": 1,
+  "title": "Dubai villa research and design references",
+  "coverage_note": "Counts describe published comparison studies. One study has two language editions. Multiple variants can apply to the same villa type. This is not a census of homes or a transaction price series.",
+  "provenance": "Publisher-maintained catalogue. Source files include their own references. Rights remain with the original publishers.",
+  "community_count": 20,
+  "model_studies": 72,
+  "reference_files": [
+    {
+      "publisher": "First Unicorn Interiors",
+      "scope": "Modelled community cost benchmarks for 2026",
+      "records": 86,
+      "csv": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/cost-index-2026.csv",
+      "sha256": "bb1f2f6fb7b84a6f53b11e9d669ef967781063013cf9c09eba502285a24da7f5"
+    },
+    {
+      "publisher": "Unicorn Renovations",
+      "scope": "Historical building register field coverage, 2017",
+      "records": 13,
+      "csv": "https://www.unicornrenovations.com/research/dubai-villa-register-2017.csv",
+      "sha256": "76d4f4d4dd4c3610e753aea38b84a540bae2090d7288bda1992a2e6d694bf0ff"
+    },
+    {
+      "publisher": "Dubai Lux Renovate",
+      "scope": "Finish sample comparison worksheet",
+      "records": 12,
+      "csv": "https://dubailuxrenovate.com/research/villa-finish-register.csv",
+      "sha256": "9ba44cb758b9a7f03aaf7870f82580cc9fefa7d8aeb696eeb6d12704892a9777"
+    }
+  ],
+  "community_coverage": [
+    {
+      "community": "Al Barari",
+      "model_studies": 3,
+      "english_csv": "https://albararivillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://albararivillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "e6f69d3dc177449f53a215a7b46909ed22d88209b83a6f26649e0cd871aea136",
+      "arabic_sha256": "741cbd04bb45f154c169adcf43f39299fb6f1f6b56ccf7af5fdb17a70fff2303"
+    },
+    {
+      "community": "Al Barsha",
+      "model_studies": 3,
+      "english_csv": "https://albarshavillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://albarshavillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "fecbe5982f4f6db9a3332fe85ab5d5b6fe100cbdd89f97ce55c156500bfaed07",
+      "arabic_sha256": "15cd0f95d23f09dbaf1f5eb331dc7bed9637833614e9a81a4f5b19a37f25c3dc"
+    },
+    {
+      "community": "Arabian Ranches",
+      "model_studies": 9,
+      "english_csv": "https://arabianranchesvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://arabianranchesvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "d6a21983250fc722666024f23329afa05639888e4271bc6ff8835ef520504505",
+      "arabic_sha256": "7eb5d6b9f35784221480211f0f1de43a5910cfece4351b60aedb4a17c643014c"
+    },
+    {
+      "community": "DAMAC Hills",
+      "model_studies": 5,
+      "english_csv": "https://damachillsvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://damachillsvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "6d13a97c1cc267fd3dbc28dee9a18ae9a640e26a198902017b3e4db92c0c4375",
+      "arabic_sha256": "7342a27771959513b3c945e3b2f217dd6053a2c6ce3908d1771d694b00120410"
+    },
+    {
+      "community": "Dubai Hills",
+      "model_studies": 6,
+      "english_csv": "https://dubaihillsvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://dubaihillsvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "c3001cb3ecceb2a7bbda51e2cfe5d0e83865b9d409a3d9b0d0acab79ee4819cb",
+      "arabic_sha256": "9378d36e486bbb6349cdbffed1e96be028e67fa94f9785850f2d03527acc6a46"
+    },
+    {
+      "community": "Emirates Hills",
+      "model_studies": 2,
+      "english_csv": "https://emirateshillsvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://emirateshillsvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "44d088ead2a3414304363ae07960c4f9c3a1c152f491b1975884b3d9661fd0f8",
+      "arabic_sha256": "47cb12e96a742fba0db54cf4fc6c7c002f66d6c1161eaa34593d6eae0ca11cdc"
+    },
+    {
+      "community": "Jumeirah",
+      "model_studies": 2,
+      "english_csv": "https://jumeirahvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://jumeirahvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "69576f994dd5421f167bfdc6b64a0a7e2f61763458c786cac762251e8d94f48a",
+      "arabic_sha256": "a920f27fb09d8b5364a3c85ff0c48a15773adc50f673f55555b5e131f46a8a73"
+    },
+    {
+      "community": "Jumeirah Bay Island",
+      "model_studies": 2,
+      "english_csv": "https://jumeirahbayislandvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://jumeirahbayislandvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "aa58f58195d37ab30707966d8abb82ba5ebb58174715567ea7a8de1744036c70",
+      "arabic_sha256": "80e88d98cfbdecf023a1ed8bd0de9591a9ea90eb3ba4f7963e9c081a908e06ef"
+    },
+    {
+      "community": "Jumeirah Golf Estates",
+      "model_studies": 5,
+      "english_csv": "https://jumeirahgolfestatesvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://jumeirahgolfestatesvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "1b549989f06bf8bf7375dff955cefd618c820f0a05331713c43737eba828352b",
+      "arabic_sha256": "48fea85e9feb8f07b6cc414bbeca22c16f41388fe7150abd452752aeb7e7dede"
+    },
+    {
+      "community": "Jumeirah Islands",
+      "model_studies": 2,
+      "english_csv": "https://jumeirahislandsvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://jumeirahislandsvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "c7e7ef7dff19af7ba8f6e531ac9939680a4b2c25b041806e19ea2edb480639f2",
+      "arabic_sha256": "74f04818ff91fce9f0ab32537ecd4ab35b89520feaedb17b019c21869c866a34"
+    },
+    {
+      "community": "Jumeirah Park",
+      "model_studies": 2,
+      "english_csv": "https://jumeirahparkvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://jumeirahparkvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "cbd6f04b1d4c74e175ab4e918047cf64a6350c2bb6ba13e06ede137ed7d11613",
+      "arabic_sha256": "97b93b4f4d405f7eb2aa09c8e8ec629ebc113089a9526c47145358cc93c07e9e"
+    },
+    {
+      "community": "La Mer",
+      "model_studies": 3,
+      "english_csv": "https://lamervillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://lamervillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "5819071e7d3ce88063e2fa2ae14fe60bcd4673f01e6d96886da4c7785f43f925",
+      "arabic_sha256": "e7ace7c4399e79564dc40eafb9ad08aeb703b1fae0e18a339333a36e04673731"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "model_studies": 2,
+      "english_csv": "https://palmjumeirahvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://palmjumeirahvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "d6a4f111a79e12c344c09b82e106a95e58c4e861c07f78ffad6f4fdecc8e34f0",
+      "arabic_sha256": "5dfd7a5d29de9ca057d92e186fa82b78f54bf990435a8e1cc7ab8972e7799f6e"
+    },
+    {
+      "community": "Pearl Jumeirah",
+      "model_studies": 1,
+      "english_csv": "https://pearljumeirahvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://pearljumeirahvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "a756c2c41086e9560a5c31a58804c24043290091c8db54169fc1e3ef5ff321be",
+      "arabic_sha256": "141f0857506aec80cc1303e59a059dabf2d1be3fd42e161cebee469b3927a91d"
+    },
+    {
+      "community": "The Lakes",
+      "model_studies": 6,
+      "english_csv": "https://lakesvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://lakesvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "5a82c5780a6e7f3712cdb89fbc0db42c28e188805e8ecc9fbdb749a433e3c1e9",
+      "arabic_sha256": "6557b4722f4137bfc96ca25af7a34d73797e90e25957945a6215190a4b9cdf64"
+    },
+    {
+      "community": "The Meadows",
+      "model_studies": 6,
+      "english_csv": "https://meadowsvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://meadowsvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "3921b6e6600dc8961f60ac6a4faaeceda8986284226c5176ac7b0ce23bd49abd",
+      "arabic_sha256": "2c42e950039d95e2723900db3e7a33d64d240e5e201fc66aec471e2faa12e20b"
+    },
+    {
+      "community": "The Springs",
+      "model_studies": 4,
+      "english_csv": "https://springsvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://springsvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "254c65181972c50ee314ae00417fc0e0da7f546a4b3aab6fde4c16d8ce6a018a",
+      "arabic_sha256": "92d8462061bfb1507fd1443ce29def3d40cd71910c87de9c282e91f669a579dd"
+    },
+    {
+      "community": "The Villa",
+      "model_studies": 2,
+      "english_csv": "https://thevilladubairenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://thevilladubairenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "e8a00405d2b41cb88266a269d79ad659a81db4ba409b1154318335b7aa3b390d",
+      "arabic_sha256": "4a7bfff20aea1ff81799262fe1f8465f7fbf40c0b5bde642e62574584f3fe493"
+    },
+    {
+      "community": "Tilal Al Ghaf",
+      "model_studies": 5,
+      "english_csv": "https://tilalalghafvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://tilalalghafvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "8c74b57cc9ce5477aa189b41c8170a927e4bec02fcc17caabc0ed4791ffc22c2",
+      "arabic_sha256": "c06c1e973f5830d6575be6a92f6104c058f40faf45d1de844a131a6d92ca19e9"
+    },
+    {
+      "community": "Victory Heights",
+      "model_studies": 2,
+      "english_csv": "https://victoryheightsvillarenovations.com/villa-comparison.csv",
+      "arabic_csv": "https://victoryheightsvillarenovations.com/ar/villa-comparison.csv",
+      "english_sha256": "2a3b318588808b2a6873066c6ecff9d2e5599583968e6653c78b4c1f3566483d",
+      "arabic_sha256": "1cacfc0ec7abeb5d186618b63b7f22b98c7e8b536df50d911cf012c7cc0150d6"
+    }
+  ]
+}
