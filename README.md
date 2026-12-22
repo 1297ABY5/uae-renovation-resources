@@ -6,6 +6,16 @@
 
 ---
 
+## Dubai villa research files
+
+[Open the machine-readable catalogue](research/dubai-villa-reference.json) or [follow changes to the catalogue](https://github.com/1297ABY5/uae-renovation-resources/commits/main/research/dubai-villa-reference.json.atom).
+
+The catalogue brings together three kinds of evidence. The renovation cost index gives modelled allowances, the historical building register analysis measures the completeness of floor-area data, and the finish register records decisions about material samples. Their scopes and dates differ. Check the original notes before combining figures.
+
+For 20 Dubai communities, each English and Arabic CSV pair covers the same villa design studies. Each row compares two proposals, explains a trade-off and points to its source guide. Count a bilingual pair once. The files describe design possibilities rather than completed projects.
+
+To reproduce a result, keep the source CSV and its SHA-256 checksum with your analysis. Use the commit history to identify the catalogue version you consulted. Credit the original publisher and observe each source's licence.
+
 ## 📋 Table of Contents
 
 - [Permit & Approval Guides](#permit--approval-guides)
