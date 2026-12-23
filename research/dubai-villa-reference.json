@@ -4,7 +4,7 @@
   "coverage_note": "Counts describe published comparison studies. One study has two language editions. Multiple variants can apply to the same villa type. This is not a census of homes or a transaction price series.",
   "provenance": "Publisher-maintained catalogue. Source files include their own references. Rights remain with the original publishers.",
   "community_count": 20,
-  "model_studies": 80,
+  "model_studies": 81,
   "reference_files": [
     {
       "publisher": "First Unicorn Interiors",
@@ -127,11 +127,11 @@
     },
     {
       "community": "Palm Jumeirah",
-      "model_studies": 2,
+      "model_studies": 3,
       "english_csv": "https://palmjumeirahvillarenovations.com/villa-comparison.csv",
       "arabic_csv": "https://palmjumeirahvillarenovations.com/ar/villa-comparison.csv",
-      "english_sha256": "d6a4f111a79e12c344c09b82e106a95e58c4e861c07f78ffad6f4fdecc8e34f0",
-      "arabic_sha256": "5dfd7a5d29de9ca057d92e186fa82b78f54bf990435a8e1cc7ab8972e7799f6e"
+      "english_sha256": "85c86a43697025a7dbc8be104fffe3c4b4a9ac20604c64c909c9fb908c4bdcda",
+      "arabic_sha256": "56b48908abc426be3b6742bce86748db04937337750180b229bec4875cd13be3"
     },
     {
       "community": "Pearl Jumeirah",
