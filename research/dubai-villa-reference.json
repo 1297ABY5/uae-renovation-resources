@@ -4,7 +4,7 @@
   "coverage_note": "Counts describe published comparison studies. One study has two language editions. Multiple variants can apply to the same villa type. This is not a census of homes or a transaction price series.",
   "provenance": "Publisher-maintained catalogue. Source files include their own references. Rights remain with the original publishers.",
   "community_count": 20,
-  "model_studies": 185,
+  "model_studies": 196,
   "reference_files": [
     {
       "publisher": "First Unicorn Interiors",
@@ -55,19 +55,19 @@
     },
     {
       "community": "DAMAC Hills",
-      "model_studies": 20,
+      "model_studies": 22,
       "english_csv": "https://damachillsvillarenovations.com/villa-comparison.csv",
       "arabic_csv": "https://damachillsvillarenovations.com/ar/villa-comparison.csv",
-      "english_sha256": "2e107d302527e8dd5c2bfa8d44a4861d61e6337ee670d13c07da8de60d7c2a90",
-      "arabic_sha256": "1fadd3ec1a6b5fd983acc861d4a958dac59418b032f91a5445e59f550b8cdfe9"
+      "english_sha256": "5c1998b4c346172899bc4d4b52ff70ce26dfc3a140f44468d80ba1ee675bfe99",
+      "arabic_sha256": "6554eb73ae6062b8b5ad3f0d5b5d6962073319887c04f234046af304bd21d999"
     },
     {
       "community": "Dubai Hills",
-      "model_studies": 12,
+      "model_studies": 13,
       "english_csv": "https://dubaihillsvillarenovations.com/villa-comparison.csv",
       "arabic_csv": "https://dubaihillsvillarenovations.com/ar/villa-comparison.csv",
-      "english_sha256": "13f1d6b5f6bb08d807c61f69fe3de95ad29044c79710be1b9a7d9dbcc7c5640b",
-      "arabic_sha256": "cfb5fecd5ac1202a71d37cb003dfb8adeb24df59964b9fa224b178341fbcc876"
+      "english_sha256": "bb83bdb27a4d294625cf96249392e56b7ed43e89dac45e0567823d865f00802f",
+      "arabic_sha256": "c2242e3f1e4e995a1ecae5a4b0c0d08776ca351f97adad4cc2b447c6fae6daf8"
     },
     {
       "community": "Emirates Hills",
@@ -103,11 +103,11 @@
     },
     {
       "community": "Jumeirah Islands",
-      "model_studies": 6,
+      "model_studies": 10,
       "english_csv": "https://jumeirahislandsvillarenovations.com/villa-comparison.csv",
       "arabic_csv": "https://jumeirahislandsvillarenovations.com/ar/villa-comparison.csv",
-      "english_sha256": "6d99156c8072127cffb0cdcdb8bcc99a967770058f75217516afadaaca9f2eda",
-      "arabic_sha256": "5eefe3959abd09a997e9aed420549036de7241244bf0572d8fbc8e2e7038428c"
+      "english_sha256": "7579b2373cf7152bdfc726535f85f74d13978002678905f7be7409499d91091b",
+      "arabic_sha256": "392d2b02a252b528454b58b9d0b46332643a83db7964653aeb217ab95944470b"
     },
     {
       "community": "Jumeirah Park",
@@ -127,11 +127,11 @@
     },
     {
       "community": "Palm Jumeirah",
-      "model_studies": 5,
+      "model_studies": 6,
       "english_csv": "https://palmjumeirahvillarenovations.com/villa-comparison.csv",
       "arabic_csv": "https://palmjumeirahvillarenovations.com/ar/villa-comparison.csv",
-      "english_sha256": "bc62e430de4ad35b946f0bd2aa7ea6b6bf442126accce3d518b5aeafa6f952d5",
-      "arabic_sha256": "1515c9852268c17f4dffb57f75ecaee35d35cede8c82b2c6a4257f9a4e5ad7d0"
+      "english_sha256": "4a6bd7a02203d22533aae2e0be67a3bdb20106fdc2fb2428689625e2f29e3a2b",
+      "arabic_sha256": "1a7f7a26c8dae9b24c9fbf644b5c01fa1721d583429e682c041e498ca3cbc544"
     },
     {
       "community": "Pearl Jumeirah",
@@ -151,19 +151,19 @@
     },
     {
       "community": "The Meadows",
-      "model_studies": 15,
+      "model_studies": 16,
       "english_csv": "https://meadowsvillarenovations.com/villa-comparison.csv",
       "arabic_csv": "https://meadowsvillarenovations.com/ar/villa-comparison.csv",
-      "english_sha256": "37fdd108f760a933c6ee44a79f3a4cae4920014c56a5df68f4fd3225fcaa4b9d",
-      "arabic_sha256": "cc5fda4dcecf2f6b70c15f14f36c80b3a18b710142366e8e61693f3aa50499f5"
+      "english_sha256": "30456def96cbebd64154f1982f05e297a015e69f07f19ac720318abca5303c14",
+      "arabic_sha256": "92528702a6bbc0c4e2ae7bd4ce8025be07896b3e28f3d328ea8d2f5cb741eae3"
     },
     {
       "community": "The Springs",
-      "model_studies": 21,
+      "model_studies": 22,
       "english_csv": "https://springsvillarenovations.com/villa-comparison.csv",
       "arabic_csv": "https://springsvillarenovations.com/ar/villa-comparison.csv",
-      "english_sha256": "aa3623ef11f640fb7c2766eee4f3a0862c2f5116ad91638e2fe66af20fc5d19c",
-      "arabic_sha256": "d367bacb1961eeef2b360becaa0d6c0c8b823bd714b74718ec5fc3a424373dbe"
+      "english_sha256": "26624bb1c26045c535a451b134444475792592b1f2f0e8283aee4aecd4f17d35",
+      "arabic_sha256": "c2968fdf9332c455e77df911eff902048e866908e1fe66012eefb3cb24775ef9"
     },
     {
       "community": "The Villa",
@@ -183,11 +183,11 @@
     },
     {
       "community": "Victory Heights",
-      "model_studies": 6,
+      "model_studies": 7,
       "english_csv": "https://victoryheightsvillarenovations.com/villa-comparison.csv",
       "arabic_csv": "https://victoryheightsvillarenovations.com/ar/villa-comparison.csv",
-      "english_sha256": "2f451e98e4832128a9cf0eee97b93e7a8545204840a3997fb206ea69b1924415",
-      "arabic_sha256": "5a0ddc4db95c7d140ee72b8b3e2a15a1f635ccc9959e614cbd0577ecad237625"
+      "english_sha256": "324e379d0c0fb9e362005aa26bf4e897701c555a74a8089c7711e8e6185de06f",
+      "arabic_sha256": "2aa720eaaa6d7538fad1fd26ea584c02367a9f72363a4d8b3a6f677e392ea0db"
     }
   ]
 }
